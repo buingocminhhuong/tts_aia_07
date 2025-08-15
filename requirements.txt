@@ -1,0 +1,29 @@
+# =============================================================================
+# REQUIREMENTS FOR HUGGING FACE SPACES DEPLOYMENT
+# AI Application Engineer Course - Assignment 07
+# =============================================================================
+
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.30.0
+numpy>=1.24.0
+
+# Audio processing
+soundfile>=0.12.0
+librosa>=0.10.0
+
+# Web interface
+gradio>=4.0.0
+
+# Additional utilities
+Pillow>=9.0.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+
+# Hugging Face specific
+huggingface-hub>=0.16.0
+accelerate>=0.20.0
+
+# System dependencies (for audio processing)
+# Note: These are automatically handled by Hugging Face Spaces
+# ffmpeg-python>=0.2.0
